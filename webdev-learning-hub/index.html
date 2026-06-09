@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WebDev Learning Hub</title>
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="WebDev Learning Hub is a free student-friendly learning website for HTML, CSS, JavaScript, responsive design, frameworks, back-end, and career guidance." />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">🌐</div>
+        <div>
+          <h1>WebDev Learning Hub</h1>
+          <p>Free web development training for students.</p>
+        </div>
+      </div>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#intro">Home</a>
+        <a href="#path">Learning Path</a>
+        <a href="#topics">Topics</a>
+        <a href="resources.html">Resources</a>
+        <a href="dashboard.html">Dashboard</a>
+      </nav>
+      <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+    </header>
+
+    <main>
+      <section class="hero" id="intro">
+        <div class="hero-copy">
+          <p class="eyebrow">Start learning web development today</p>
+          <h2>Build modern websites with free lessons, projects, and tools.</h2>
+          <p>WebDev Learning Hub organizes beginner-to-advanced topics in a step-by-step path, with quizzes, practice exercises, video lessons, and progress tracking.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#path">Explore the Path</a>
+            <a class="btn btn-secondary" href="resources.html">View Resources</a>
+          </div>
+          <div class="search-panel" aria-label="Search topics and resources">
+            <label for="siteSearch" class="sr-only">Search topics and resources</label>
+            <input id="siteSearch" type="search" placeholder="Search topics, tutorials, videos..." />
+            <button id="searchButton" class="btn">Search</button>
+          </div>
+        </div>
+
+        <aside class="hero-card">
+          <div class="card-heading">
+            <span class="icon">🎯</span>
+            <div>
+              <h3>Learning Progress</h3>
+              <p>Track your completed lessons and keep momentum.</p>
+            </div>
+          </div>
+          <div class="progress-summary">
+            <div>
+              <span class="stat" id="completedCount">0</span>
+              <p>Lessons completed</p>
+            </div>
+            <div>
+              <span class="stat" id="favoriteCount">0</span>
+              <p>Saved resources</p>
+            </div>
+          </div>
+          <div class="progress-bar-wrapper" aria-label="Overall course progress">
+            <div class="progress-bar" id="overallProgress"><span></span></div>
+            <p class="progress-label"><span id="progressPercent">0%</span> complete</p>
+          </div>
+          <a class="btn btn-primary" href="dashboard.html">Go to Dashboard</a>
+        </aside>
+      </section>
+
+      <section class="content-block" id="path">
+        <div class="section-header">
+          <p class="eyebrow">Structured learning</p>
+          <h2>Your free developer journey</h2>
+          <p>Follow a guided curriculum from HTML fundamentals to career-ready projects.</p>
+        </div>
+
+        <div class="path-grid">
+          <article class="path-card">
+            <span class="stage">Beginner</span>
+            <h3>HTML Basics</h3>
+            <p>Learn markup, structure pages, and build accessible content.</p>
+            <p class="mini">Includes beginner quiz and mini-site project.</p>
+          </article>
+          <article class="path-card">
+            <span class="stage">Beginner</span>
+            <h3>CSS Fundamentals</h3>
+            <p>Style layouts, typography, colors, and responsive blocks.</p>
+            <p class="mini">Includes styling exercises and a personal portfolio project.</p>
+          </article>
+          <article class="path-card">
+            <span class="stage">Intermediate</span>
+            <h3>JavaScript Basics</h3>
+            <p>Understand variables, functions, DOM interaction, and events.</p>
+            <p class="mini">Includes interactive quiz and calculator mini-project.</p>
+          </article>
+          <article class="path-card">
+            <span class="stage">Intermediate</span>
+            <h3>Responsive Web Design</h3>
+            <p>Create websites that adapt to mobile, tablet, and desktop.</p>
+            <p class="mini">Includes responsive layout challenges and a landing page build.</p>
+          </article>
+          <article class="path-card">
+            <span class="stage">Intermediate</span>
+            <h3>Bootstrap</h3>
+            <p>Use Bootstrap components and responsive utilities to build UI fast.</p>
+            <p class="mini">Includes responsive cards, navigation, and grid tutorials.</p>
+          </article>
+          <article class="path-card">
+            <span class="stage">Advanced</span>
+            <h3>React</h3>
+            <p>Build interactive user interfaces with component-driven development.</p>
+            <p class="mini">Includes hooks, state, and SPA best practices.</p>
+          </article>
+          <article class="path-card">
+            <span class="stage">Advanced</span>
+            <h3>Git & GitHub</h3>
+            <p>Learn version control, branches, collaboration, and deployment workflows.</p>
+            <p class="mini">Includes Git commands, GitHub repos, and pull request practice.</p>
+          </article>
+          <article class="path-card">
+            <span class="stage">Advanced</span>
+            <h3>Back-End Development</h3>
+            <p>Learn server basics, APIs, routing, and building dynamic apps.</p>
+            <p class="mini">Includes REST API exercises and mini project.</p>
+          </article>
+          <article class="path-card">
+            <span class="stage">Advanced</span>
+            <h3>Database Basics</h3>
+            <p>Understand relational data, queries, and database design.</p>
+            <p class="mini">Includes schema exercises and data-driven practice.</p>
+          </article>
+          <article class="path-card">
+            <span class="stage">Project</span>
+            <h3>Project-Based Learning</h3>
+            <p>Build real portfolio projects with code, documentation, and deployment.</p>
+            <p class="mini">Mini-projects include blog, dashboard, and portfolio site.</p>
+          </article>
+          <article class="path-card">
+            <span class="stage">Career</span>
+            <h3>Career Guidance</h3>
+            <p>Prepare for interviews, resumes, freelance work, and developer pathways.</p>
+            <p class="mini">Includes job-ready tips, networking, and portfolio checklist.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-block" id="topics">
+        <div class="section-header">
+          <p class="eyebrow">Topic categories</p>
+          <h2>Explore every topic</h2>
+          <p>Open each module to see lessons, quizzes, video guides, and resources.</p>
+        </div>
+
+        <div class="topic-grid" id="topicGrid"></div>
+      </section>
+
+      <section class="content-block" id="video-learning">
+        <div class="section-header">
+          <p class="eyebrow">Video learning</p>
+          <h2>Watch topic-based lessons from trusted sources</h2>
+          <p>Browse free videos embedded from YouTube and official tutorials, organized by beginner, intermediate, and advanced levels.</p>
+        </div>
+        <div class="video-tabs" role="tablist" aria-label="Video difficulty selector">
+          <button class="tab active" data-filter="All">All Levels</button>
+          <button class="tab" data-filter="Beginner">Beginner</button>
+          <button class="tab" data-filter="Intermediate">Intermediate</button>
+          <button class="tab" data-filter="Advanced">Advanced</button>
+        </div>
+        <div class="video-grid" id="videoGrid"></div>
+      </section>
+
+      <section class="content-block highlight-panel">
+        <div class="highlight-copy">
+          <p class="eyebrow">Free tutorials and docs</p>
+          <h2>Trusted learning resources</h2>
+          <p>Access free documentation, step-by-step tutorials, and curated learning paths from reputable sites.</p>
+          <div class="resource-links">
+            <a href="https://developer.mozilla.org/en-US/docs/Learn" target="_blank" rel="noopener noreferrer">MDN Web Docs</a>
+            <a href="https://www.freecodecamp.org/" target="_blank" rel="noopener noreferrer">freeCodeCamp</a>
+            <a href="https://www.w3schools.com/" target="_blank" rel="noopener noreferrer">W3Schools</a>
+            <a href="https://www.khanacademy.org/computing/computer-programming" target="_blank" rel="noopener noreferrer">Khan Academy</a>
+          </div>
+        </div>
+        <div class="video-cards">
+          <article class="video-card">
+            <h3>HTML Crash Course</h3>
+            <div class="video-wrapper">
+              <iframe src="https://www.youtube.com/embed/pQN-pnXPaVg" title="HTML Tutorial for Beginners" allowfullscreen loading="lazy"></iframe>
+            </div>
+          </article>
+          <article class="video-card">
+            <h3>CSS Basics</h3>
+            <div class="video-wrapper">
+              <iframe src="https://www.youtube.com/embed/yfoY53QXEnI" title="CSS Tutorial for Beginners" allowfullscreen loading="lazy"></iframe>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-block borderless">
+        <div class="section-header">
+          <p class="eyebrow">Practice, quizzes, projects</p>
+          <h2>Learn by doing</h2>
+          <p>Every module includes a quiz, a hands-on exercise, and a mini-project example.</p>
+        </div>
+
+        <div class="practice-grid">
+          <article class="practice-card">
+            <span class="icon">✅</span>
+            <h3>Quizzes</h3>
+            <p>Short self-check quizzes refresh the core concepts after each topic.</p>
+          </article>
+          <article class="practice-card">
+            <span class="icon">🧪</span>
+            <h3>Practice Exercises</h3>
+            <p>Apply knowledge with interactive exercises and coding challenges.</p>
+          </article>
+          <article class="practice-card">
+            <span class="icon">🚀</span>
+            <h3>Mini Projects</h3>
+            <p>Finish portfolio-ready mini-projects like a landing page, calculator, and API dashboard.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div>
+          <h3>About</h3>
+          <p>WebDev Learning Hub is built for students who want accessible, structured web development training.</p>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <p><a href="mailto:hello@webdevlearninghub.org">hello@webdevlearninghub.org</a></p>
+          <p>Follow free online channels for updates and tips.</p>
+        </div>
+        <div>
+          <h3>FAQ</h3>
+          <p>How do I start? Use the learning path and save resources in Dashboard.</p>
+          <p>Can I use these resources offline? Many listed tutorials offer downloadable guides.</p>
+        </div>
+        <div>
+          <h3>Useful Links</h3>
+          <a href="resources.html">Free Resources</a>
+          <a href="dashboard.html">Student Dashboard</a>
+          <a href="#topics">Topic Guide</a>
+        </div>
+      </div>
+      <p class="footer-note">© 2026 WebDev Learning Hub · Free educational resources only</p>
+    </footer>
+  </div>
+  <script src="script.js" defer></script>
+</body>
+</html>

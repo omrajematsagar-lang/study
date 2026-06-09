@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard – WebDev Learning Hub</title>
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="Student dashboard for tracking completed lessons, favorite resources, and learning progress on WebDev Learning Hub." />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">📊</div>
+        <div>
+          <h1>Student Dashboard</h1>
+          <p>Track your progress and save the resources you love.</p>
+        </div>
+      </div>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="resources.html">Resources</a>
+        <a href="index.html#topics">Topics</a>
+      </nav>
+      <button id="themeToggleDash" class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+    </header>
+
+    <main>
+      <section class="hero hero-small">
+        <div class="hero-copy">
+          <p class="eyebrow">Your study center</p>
+          <h2>See your learning stats, completed lessons, and favorite resources.</h2>
+          <p>Update your progress with one click and keep your study path organized.</p>
+        </div>
+      </section>
+
+      <section class="content-block dashboard-grid">
+        <article class="dashboard-card">
+          <h3>Progress Overview</h3>
+          <div class="dashboard-stat">
+            <span id="dashboardLessons">0</span>
+            <p>Lessons completed</p>
+          </div>
+          <div class="progress-bar-wrapper">
+            <div class="progress-bar" id="dashboardProgress"><span></span></div>
+            <p class="progress-label"><span id="dashboardPercent">0%</span> finished</p>
+          </div>
+        </article>
+
+        <article class="dashboard-card">
+          <h3>Saved resources</h3>
+          <div class="dashboard-stat">
+            <span id="dashboardFavorites">0</span>
+            <p>Favorites saved</p>
+          </div>
+          <p>Keep your best tutorials, cheat sheets, and coding sites handy.</p>
+        </article>
+
+        <article class="dashboard-card full-width">
+          <h3>Mark lesson complete</h3>
+          <p>Select lessons below and track your progress automatically.</p>
+          <div class="topic-list" id="dashboardTopicList"></div>
+        </article>
+
+        <article class="dashboard-card full-width">
+          <h3>Favorite learning resources</h3>
+          <div id="dashboardFavoriteList" class="resource-list"></div>
+        </article>
+
+        <article class="dashboard-card full-width">
+          <h3>Study Notes</h3>
+          <textarea id="notesInput" class="notes-input" placeholder="Write quick notes for lessons, projects, and ideas..."></textarea>
+          <button id="saveNotesButton" type="button" class="btn btn-secondary">Save Notes</button>
+          <p class="notes-status" id="notesStatus">Your notes are saved locally in the browser.</p>
+        </article>
+
+        <article class="dashboard-card full-width">
+          <h3>Certificate</h3>
+          <p>Complete all lessons to unlock a completion certificate you can save or print.</p>
+          <button id="certificateButton" type="button" class="btn btn-primary">Generate Certificate</button>
+          <div id="certificateMessage" class="certificate-message"></div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div>
+          <h3>Need help?</h3>
+          <p>Mark resources and lessons while studying to keep your learning path clear.</p>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <p><a href="mailto:hello@webdevlearninghub.org">hello@webdevlearninghub.org</a></p>
+        </div>
+        <div>
+          <h3>FAQ</h3>
+          <p>How can I save a resource? Use the heart icon on the resources page.</p>
+        </div>
+        <div>
+          <h3>Quick links</h3>
+          <a href="index.html">Home</a>
+          <a href="resources.html">Resources</a>
+        </div>
+      </div>
+      <p class="footer-note">© 2026 WebDev Learning Hub · Student dashboard</p>
+    </footer>
+  </div>
+  <script src="script.js" defer></script>
+</body>
+</html>
